@@ -1,5 +1,3 @@
-## Propulsion Microcontroller
-
 ### Command 0x10 – Reset Motor Controller
 Request Message:
 * Payload Size: 1 byte (null)
