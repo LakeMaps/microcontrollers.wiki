@@ -18,12 +18,12 @@ Development of this page is being discussed in [this issue](https://github.com/L
    * [0x12 - Get Propulsion Configuration](https://github.com/LakeMaps/Arduino/wiki/Propulsion-Microcontroller-API#command-0x12--get-motor-controller-configuration)
    * [0x13 - Set Motor Speeds](https://github.com/LakeMaps/Arduino/wiki/Propulsion-Microcontroller-API#command-0x13--set-motor-speeds)
 
-# Protocol Syntax
+## Protocol Syntax
 The protocol is used to provide a consistent method by which serial communication is sent/received on the boat. It begins and ends with a standard header and footer and contains a payload of varying size dependent upon the function of the message (command) being sent.
 
 The protocol assumes the computer (onboard or shoreside) is issuing a request to the microcontroller. In this way, the computer is able to control the flow and rate of information transfer.
 The structure of a message is as follows:
-## Message Structure
+### Message Structure
 | Start Indicator| Command Number| Payload | CRC16 (MSB) | CRC16 (LSB) |
 | :-------------: |:-------------:| :-----:| :-----:| :-----:|
 | 0xAA | 0x00 to 0xFF | Varying Size | 0x00 to 0xFF | 0x00 to 0xFF |
@@ -58,12 +58,3 @@ The payload of each message is dependent upon the command issued. However, each 
 
 ### CRC16 – Checksum
 The CRC16 (a 16-bit [Cyclic Redundancy Check](https://en.wikipedia.org/wiki/Cyclic_redundancy_check)) is a method by which the validity of a serial message can be verified. It is a mathematical equation applied to the entire message (except the CRC itself) by the sender and is then verified by the receiver. If there is a discrepancy then it is known that the message is corrupted.
-
-# Command Descriptions
-
-## Wireless Communication Microcontroller
-### Command 0x00 – Reset Wireless Module
-### Command 0x01 – Set Wireless Module Configuration
-### Command 0x02 – Get Wireless Module Configuration
-### Command 0x03 – Wireless Receive
-### Command 0x04 – Wireless Transmit
