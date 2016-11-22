@@ -1,3 +1,7 @@
+### Usage of this Page
+This page contains the commands used when communicating to and from the Wireless Communication Modules.
+
+More details about the communication protocol can be found via the [API Documentation Homepage](https://github.com/LakeMaps/Arduino/wiki/API-Documentation).
 ### Command 0x10 – Reset Motor Controller
 Request Message:
 * Payload Size: 1 byte (null)
