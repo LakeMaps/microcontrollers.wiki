@@ -1,4 +1,17 @@
-## Usage of this Page
+### Table of Contents
+1.  [Protocol Syntax](https://github.com/LakeMaps/Arduino/wiki/API-Documentation#protocol-syntax)
+   * [Message Structure](https://github.com/LakeMaps/Arduino/wiki/API-Documentation#message-structure)
+   * [Start Indicator Byte](https://github.com/LakeMaps/Arduino/wiki/API-Documentation#start-indicator)
+   * [Command Number](https://github.com/LakeMaps/Arduino/wiki/API-Documentation#command-number)
+   * [Payload](https://github.com/LakeMaps/Arduino/wiki/API-Documentation#payload)
+   * [CRC-16 Checksum](https://github.com/LakeMaps/Arduino/wiki/API-Documentation#crc16--checksum)
+2.  [Propulsion Commands](https://github.com/LakeMaps/Arduino/wiki/Propulsion-Microcontroller-API)
+   * [0x10 - Reset Propulsion System](https://github.com/LakeMaps/Arduino/wiki/Propulsion-Microcontroller-API#command-0x10--reset-motor-controller)
+   * [0x11 - Set Propulsion Configuration](https://github.com/LakeMaps/Arduino/wiki/Propulsion-Microcontroller-API#command-0x11--set-motor-controller-configuration)
+   * [0x12 - Get Propulsion Configuration](https://github.com/LakeMaps/Arduino/wiki/Propulsion-Microcontroller-API#command-0x12--get-motor-controller-configuration)
+   * [0x13 - Set Motor Speeds](https://github.com/LakeMaps/Arduino/wiki/Propulsion-Microcontroller-API#command-0x13--set-motor-speeds)
+
+### Usage of this Page
 This page is intended for the developers of the communication protocol that will enable our interfacing microcontrollers to speak to our computers (both onboard and shoreside).
 
 It describes the message structure to be followed and defines an exhaustive set of commands that are used to communicate between devices. Further, each command has an inherent payload structure for each direction of data transfer which is also described here.
@@ -15,7 +28,7 @@ The structure of a message is as follows:
 | :-------------: |:-------------:| :-----:| :-----:| :-----:|
 | 0xAA | 0x00 to 0xFF | Varying Size | 0x00 to 0xFF | 0x00 to 0xFF |
 
-### Start Indicator
+### Start Indicator Byte
 Each message begins with the same byte, always 0xAA.
 
 ### Command Number
