@@ -1,3 +1,10 @@
+### Usage of this Page
+This page is intended for the developers of the communication protocol that will enable our interfacing microcontrollers to speak to our computers (both onboard and shoreside).
+
+It describes the message structure to be followed and defines an exhaustive set of commands that are used to communicate between devices. Further, each command has an inherent payload structure for each direction of data transfer which is also described here.
+
+Development of this page is being discussed in [this issue](https://github.com/LakeMaps/Arduino/issues/1).
+
 ### Table of Contents
 1.  [Protocol Syntax](https://github.com/LakeMaps/Arduino/wiki/API-Documentation#protocol-syntax)
    * [Message Structure](https://github.com/LakeMaps/Arduino/wiki/API-Documentation#message-structure)
@@ -10,13 +17,6 @@
    * [0x11 - Set Propulsion Configuration](https://github.com/LakeMaps/Arduino/wiki/Propulsion-Microcontroller-API#command-0x11--set-motor-controller-configuration)
    * [0x12 - Get Propulsion Configuration](https://github.com/LakeMaps/Arduino/wiki/Propulsion-Microcontroller-API#command-0x12--get-motor-controller-configuration)
    * [0x13 - Set Motor Speeds](https://github.com/LakeMaps/Arduino/wiki/Propulsion-Microcontroller-API#command-0x13--set-motor-speeds)
-
-### Usage of this Page
-This page is intended for the developers of the communication protocol that will enable our interfacing microcontrollers to speak to our computers (both onboard and shoreside).
-
-It describes the message structure to be followed and defines an exhaustive set of commands that are used to communicate between devices. Further, each command has an inherent payload structure for each direction of data transfer which is also described here.
-
-Development of this page is being discussed in [this issue](https://github.com/LakeMaps/Arduino/issues/1).
 
 # Protocol Syntax
 The protocol is used to provide a consistent method by which serial communication is sent/received on the boat. It begins and ends with a standard header and footer and contains a payload of varying size dependent upon the function of the message (command) being sent.
