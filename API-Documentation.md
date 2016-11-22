@@ -6,12 +6,12 @@ It describes the message structure to be followed and defines an exhaustive set 
 Development of this page is being discussed in [this issue](https://github.com/LakeMaps/Arduino/issues/1).
 
 ### Table of Contents
-1.  [Protocol Syntax](https://github.com/LakeMaps/Arduino/wiki/API-Documentation#protocol-syntax)
-   * [Message Structure](https://github.com/LakeMaps/Arduino/wiki/API-Documentation#message-structure)
-   * [Start Indicator Byte](https://github.com/LakeMaps/Arduino/wiki/API-Documentation#start-indicator)
-   * [Command Number](https://github.com/LakeMaps/Arduino/wiki/API-Documentation#command-number)
-   * [Payload](https://github.com/LakeMaps/Arduino/wiki/API-Documentation#payload)
-   * [CRC-16 Checksum](https://github.com/LakeMaps/Arduino/wiki/API-Documentation#crc16--checksum)
+1.  [Protocol Syntax](https://github.com/LakeMaps/Arduino/wiki/Protocol-Syntax)
+   * [Message Structure](https://github.com/LakeMaps/Arduino/wiki/Protocol-Syntax#message-structure)
+   * [Start Indicator Byte](https://github.com/LakeMaps/Arduino/wiki/Protocol-Syntax#start-indicator-byte)
+   * [Command Number Byte](https://github.com/LakeMaps/Arduino/wiki/Protocol-Syntax#command-number-byte)
+   * [Payload](https://github.com/LakeMaps/Arduino/wiki/Protocol-Syntax#payload)
+   * [CRC-16 Checksum](https://github.com/LakeMaps/Arduino/wiki/Protocol-Syntax#crc16--checksum)
 2.  [Wireless Communication Commands](https://github.com/LakeMaps/Arduino/wiki/Wireless-Communication-Microcontroller-API)
    * [0x00 - Reset Wireless Module](https://github.com/LakeMaps/Arduino/wiki/Wireless-Communication-Microcontroller-API#command-0x00--reset-wireless-module)
    * [0x01 - Set Wireless Configuration](https://github.com/LakeMaps/Arduino/wiki/Wireless-Communication-Microcontroller-API#command-0x01--set-wireless-module-configuration)
