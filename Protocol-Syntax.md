@@ -10,7 +10,7 @@ The structure of a message is as follows:
 ### Start Indicator Byte
 Each message begins with the same byte, always 0xAA.
 
-### Command Number
+### Command Number Byte
 The type of message being sent is indicated by the command number. Each microcontroller has a block of commands reserved exclusively for it. This provides further consistency and a means of easily adding commands.
 
 Block Start	|Block End|	Microcontroller|
