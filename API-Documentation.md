@@ -18,7 +18,7 @@ Development of this page is being discussed in [this issue](https://github.com/L
    * [0x02 - Get Wireless Configuration](https://github.com/LakeMaps/Arduino/wiki/Wireless-Communication-Microcontroller-API#command-0x02--get-wireless-module-configuration)
    * [0x03 - Wireless Receive](https://github.com/LakeMaps/Arduino/wiki/Wireless-Communication-Microcontroller-API#command-0x03--wireless-receive)
    * [0x04 - Wireless Transmit](https://github.com/LakeMaps/Arduino/wiki/Wireless-Communication-Microcontroller-API#command-0x04--wireless-transmit)
-3.  [Propulsion Commands](https://github.com/LakeMaps/Arduino/wiki/Propulsion-Microcontroller-API)
+3.  [Propulsion Module Commands](https://github.com/LakeMaps/Arduino/wiki/Propulsion-Microcontroller-API)
    * [0x10 - Reset Propulsion Module](https://github.com/LakeMaps/Arduino/wiki/Propulsion-Microcontroller-API#command-0x10--reset-motor-controller)
    * [0x11 - Set Propulsion Configuration](https://github.com/LakeMaps/Arduino/wiki/Propulsion-Microcontroller-API#command-0x11--set-motor-controller-configuration)
    * [0x12 - Get Propulsion Configuration](https://github.com/LakeMaps/Arduino/wiki/Propulsion-Microcontroller-API#command-0x12--get-motor-controller-configuration)
