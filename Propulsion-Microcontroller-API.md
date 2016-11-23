@@ -84,7 +84,9 @@ Request Message:
 * Payload Size: 9 bytes
 * Used to set the speed of both motors simultaneously
 
-Request 0x13 – Set Motor Speeds
+Response Message:
+* The response from the microcontroller to a set motor speed is to reply with the new motor speed to confirm the set was successful
+* Payload Size: 9 bytes
 
 Byte|	Description|	Valid Range
 |:---:|:---:|:---:|
@@ -98,6 +100,28 @@ Byte|	Description|	Valid Range
 1|M1 Speed|Integer -100 to 100|
 0|M1 Speed (LSB)|Integer -100 to 100|
 
+### Command 0x14 - Get Motor Currents
+
+Request Message:
+*  Used to request the current being consumed by both motors.
+*  Payload Size: 1 byte (null)
+
 Response Message:
-* The response from the microcontroller to a set motor speed is to reply with the new motor speed to confirm the set was successful
-* Payload Size: 9 bytes
+*  Reply from the microcontroller contains the current of both motors in milliamps.
+*  Payload size: 9 bytes
+
+|:---:|:---:|:---:|
+Byte|Description|Valid Range
+0|Reserved for Expansion|	0
+1|M0 Current|Integer > 0
+2|M0 Current|Integer > 0		
+3|M0 Current|Integer > 0		
+4|M0 Current|Integer > 0		
+5|M1 Current|Integer > 0
+6|M1 Current|Integer > 0		
+7|M1 Current|Integer > 0		
+8 (LSB)|M1 Current|Integer > 0	
+
+
+
+
