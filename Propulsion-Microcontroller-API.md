@@ -3,15 +3,21 @@ This page contains the commands used when communicating to and from the Wireless
 
 More details about the communication protocol can be found via the [API Documentation Homepage](https://github.com/LakeMaps/Arduino/wiki/API-Documentation).
 
+---
+
 ## Command 0x10 – Reset Motor Controller
-Request Message:
+
+**Request Message:**
 * Payload Size: 1 byte (null)
 
-Response Message:
+**Response Message:**
 * Payload Size: 1 byte
 
+---
+
 ## Command 0x11 – Set Motor Controller Configuration
-Request Message:
+
+**Request Message:**
 * Payload Size: 14 Bytes
 * See [Qik 2s12v10 User Guide -> Configuration Parameters](https://www.pololu.com/docs/0J29/5.a) for more details
 
@@ -32,8 +38,7 @@ Byte|	Description|	Valid Range
 1|	Motor M0 Current Limit Response|	0 to 127
 0 (LSB)|Motor M1 Current Limit Response|	0 to 127
 
-
-Response Message:
+**Response Message:**
 * Payload Size: 13 Bytes
 * The reponse contains the configuration as it was just set. This is used to confirm the correct change was made to the parameters
 * See [Qik 2s12v10 User Guide -> Configuration Parameters](https://www.pololu.com/docs/0J29/5.a) for more details
@@ -54,12 +59,15 @@ Byte|	Description|	Valid Range
 1|	Motor M0 Current Limit Response|	0 to 127
 0 (LSB)|Motor M1 Current Limit Response|	0 to 127
 
+---
+
 ## Command 0x12 – Get Motor Controller Configuration
-Request Message:
+
+**Request Message:**
 * Payload Size: 1 byte (null)
 * This command reads the configuration of the motor controller without modifying any of the settings
 
-Response Message:
+**Response Message:**
 * Payload Size: 13 bytes
 * See [Qik 2s12v10 User Guide -> Configuration Parameters](https://www.pololu.com/docs/0J29/5.a) for more details
 
@@ -79,13 +87,15 @@ Byte|	Description|	Valid Range
 1|	Motor M0 Current Limit Response|	0 to 127
 0 (LSB)|Motor M1 Current Limit Response|	0 to 127
 
+---
+
 ## Command 0x13 – Set Motor Speeds
 
-Request Message:
+**Request Message:**
 * Payload Size: 9 bytes
 * Used to set the speed of both motors simultaneously
 
-Response Message:
+**Response Message:**
 * Payload Size: 9 bytes
 * The response from the microcontroller to a set motor speed is to reply with the new motor speed to confirm the set was successful
 
@@ -101,13 +111,15 @@ Byte|	Description|	Valid Range
 1|M1 Speed|Integer -100 to 100|
 0|M1 Speed (LSB)|Integer -100 to 100|
 
+---
+
 ## Command 0x14 - Get Motor Currents
 
-Request Message:
+**Request Message:**
 *  Payload Size: 1 byte (null)
 *  Used to request the current being consumed by both motors.
 
-Response Message:
+**Response Message:**
 *  Payload size: 9 bytes
 *  Reply from the microcontroller contains the current of both motors in milliamps.
 
@@ -123,13 +135,16 @@ Byte|Description|Valid Range
 7|M1 Current|Integer > 0		
 8 (LSB)|M1 Current|Integer > 0	
 
+---
+
 ## Command 0x15 – Get Errors
-Request Message:
+
+**Request Message:**
 *  Payload Size: 1 byte (null)
 *  Requests the errors currently active on the device.
 *  Note: The act of reading the errors will clear them from the device.
 
-Response Message:
+**Response Message:**
 *  Payload Size: 1 byte
 *  See [Qik 2s12v10 User Guide -> Get Error Byte](https://www.pololu.com/docs/0J29/5.c) for details
 
