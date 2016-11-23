@@ -8,7 +8,7 @@ The structure of a message is as follows:
 
 | Start Indicator| Command Number| Payload | CRC16 (MSB) | CRC16 (LSB) |
 | :-------------: |:-------------:| :-----:| :-----:| :-----:|
-| `0xAA` | `0x00` to `0xFF` | Varying Size | `0x00` to `0xFF` | `0x00` to `0xFF` |
+| `0xAA` | `0x00` to `0xFF` | Varying size | `0x00` to `0xFF` | `0x00` to `0xFF` |
 
 ### Start Indicator Byte
 
@@ -20,8 +20,8 @@ The type of message being sent is indicated by the command number. Each microcon
 
 Block Start	|Block End|	Microcontroller|
 | :-------------: |:-------------:| :-----:|
-`0x00`|	`0x0F`|	Wireless Communications|
-`0x10`|	`0x1F`|	Propulsion
+`0x00`|	`0x0F`|	[Wireless Communications](https://github.com/LakeMaps/Arduino/wiki/Wireless-Communication-Microcontroller-API)
+`0x10`|	`0x1F`|	[Propulsion](https://github.com/LakeMaps/Arduino/wiki/Propulsion-Microcontroller-API)
 `0x20`|	`0x2F`|	Navigation
 `0x30`|	`0x3F`|	
 `0x40`|	`0x4F`|	
