@@ -122,6 +122,12 @@ Byte|Description|Valid Range
 7|M1 Current|Integer > 0		
 8 (LSB)|M1 Current|Integer > 0	
 
-
-
-
+### Command 0x15 – Get Errors
+Request Message:
+*  Payload Size: 1 byte (null)
+*  Requests the errors currently active on the device.
+*  Note: The act of reading the errors will clear them from the device.
+Response Message:
+*  Payload Size: 1 byte
+*  See Qik 2s12v10 User Guide Get Errors for details.
+The table below explains the individual bit meanings of the single byte of the payload.
