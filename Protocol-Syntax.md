@@ -6,9 +6,9 @@ The structure of a message is as follows:
 
 ## Message Structure
 
-| Start Indicator| Command Number| Payload | CRC16 (MSB) | CRC16 (LSB) |
-| :-------------: |:-------------:| :-----:| :-----:| :-----:|
-| `0xAA` | `0x00` to `0xFF` | Varying size | `0x00` to `0xFF` | `0x00` to `0xFF` |
+| Start Indicator| Command Number| Payload | CRC16 |
+| :-------------: |:-------------:| :-----:| :----:|
+| `0xAA` | `0x00` to `0xFF` | Varying size | `0x0000` to `0xFFFF` |
 
 ### Start Indicator Byte
 
