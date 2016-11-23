@@ -2,8 +2,55 @@
 This page contains the commands used when communicating to and from the Wireless Communication Modules.
 
 More details about the communication protocol can be found via the [API Documentation Home Page](https://github.com/LakeMaps/Arduino/wiki/API-Documentation).
-### Command 0x00 – Reset Wireless Module
-### Command 0x01 – Set Wireless Module Configuration
-### Command 0x02 – Get Wireless Module Configuration
-### Command 0x03 – Wireless Receive
-### Command 0x04 – Wireless Transmit
+
+---
+
+## Command 0x00 – Reset Wireless Module
+
+**Request Message:**
+*  Payload Size: 1 byte (null)
+
+**Response Message:**
+*  Payload Size: 1 byte
+ 
+---
+
+## Command 0x01 – Set Wireless Module Configuration
+
+---
+
+## Command 0x02 – Get Wireless Module Configuration
+
+---
+
+## Command 0x03 – Wireless Receive
+
+**Request Message:**
+*  Payload Size: 1 byte (null)
+
+**Response Message:**
+*  Payload Size: 64 bytes
+
+Byte|	Description|	Valid Range
+|:---:|:---:|:---:|
+0|Message Available|True/False
+1 to 61|Message Received|Any
+62 to 63|RSSI|0 to -114 (dBm)
+
+---
+
+## Command 0x04 – Wireless Transmit
+
+**Request Message:**
+*  Payload Size: 61 bytes (contents of message)
+
+Byte|	Description|	Valid Range
+|:---:|:---:|:---:|
+0 to 60|Message to Send|Any
+
+**Response Message:**
+*  Payload Size: 1 bytes
+
+Byte|	Description|	Valid Range
+|:---:|:---:|:---:|
+0 |TX Successful|True or False
