@@ -110,9 +110,9 @@ Response Message:
 *  Reply from the microcontroller contains the current of both motors in milliamps.
 *  Payload size: 9 bytes
 
-|:---:|:---:|:---:|
 Byte|Description|Valid Range
-0|Reserved for Expansion|	0
+|:---:|:---:|:---:|
+0|Reserved for Expansion|0
 1|M0 Current|Integer > 0
 2|M0 Current|Integer > 0		
 3|M0 Current|Integer > 0		
