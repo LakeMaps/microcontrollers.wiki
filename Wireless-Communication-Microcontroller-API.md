@@ -44,7 +44,7 @@ Byte|	Description|	Valid Range
 *  This command only reads one register at a time
 
 **Request Message:**
-*  Payload Size: 1 bytes
+*  Payload Size: 1 byte
 
 Byte|	Description|	Valid Range
 |:---:|:---:|:---:|
