@@ -17,9 +17,46 @@ More details about the communication protocol can be found via the [API Document
 
 ## Command 0x01 – Set Wireless Module Configuration
 
+*  Information about which settings can be modified can be found in Section 6 of the [RFM69HCW Manual](https://cdn.sparkfun.com/datasheets/Wireless/General/RFM69HCW-V1.1.pdf)
+*  This command only modifies one register at a time
+
+**Request Message:**
+*  Payload Size: 2 bytes
+
+Byte|	Description|	Valid Range
+|:---:|:---:|:---:|
+0|Register to Modify|See [RFM69HCW Manual](https://cdn.sparkfun.com/datasheets/Wireless/General/RFM69HCW-V1.1.pdf)
+1|New Configuration|Varies
+
+**Response Message:**
+*  Payload Size: 2 bytes
+
+Byte|	Description|	Valid Range
+|:---:|:---:|:---:|
+0|Register that was Set|See [RFM69HCW Manual](https://cdn.sparkfun.com/datasheets/Wireless/General/RFM69HCW-V1.1.pdf)
+1|New Configuration Value|Varies
+
 ---
 
 ## Command 0x02 – Get Wireless Module Configuration
+
+*  Information about which settings can be modified can be found in Section 6 of the [RFM69HCW Manual](https://cdn.sparkfun.com/datasheets/Wireless/General/RFM69HCW-V1.1.pdf)
+*  This command only reads one register at a time
+
+**Request Message:**
+*  Payload Size: 1 bytes
+
+Byte|	Description|	Valid Range
+|:---:|:---:|:---:|
+0|Register to Read|See [RFM69HCW Manual](https://cdn.sparkfun.com/datasheets/Wireless/General/RFM69HCW-V1.1.pdf)
+
+**Response Message:**
+*  Payload Size: 2 bytes
+
+Byte|	Description|	Valid Range
+|:---:|:---:|:---:|
+0|Register that was Read|See [RFM69HCW Manual](https://cdn.sparkfun.com/datasheets/Wireless/General/RFM69HCW-V1.1.pdf)
+1|Value in Register|Varies
 
 ---
 
