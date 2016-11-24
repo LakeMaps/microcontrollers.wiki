@@ -86,3 +86,5 @@ Byte|	Description|	Valid Range
 
 **Response Message:**
 * Payload Size:  bytes
+
+INCOMPLETE: https://github.com/sparkfun/SparkFun_MMA8452Q_Arduino_Library/tree/V_1.1.0
