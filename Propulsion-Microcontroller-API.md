@@ -18,74 +18,39 @@ More details about the communication protocol can be found via the [API Document
 ## Command 0x11 – Set Motor Controller Configuration
 
 **Request Message:**
-* Payload Size: 14 Bytes
-* See [Qik 2s12v10 User Guide -> Configuration Parameters](https://www.pololu.com/docs/0J29/5.a) for more details
+*  Payload Size: 2 bytes
 
 Byte|	Description|	Valid Range
 |:---:|:---:|:---:|
-13 (MSB)|	MSB of Set Indicator Word|	0b00000000 to 0b00001111
-12|	LSB of Set Indicator Word|	0b00000000 to 0b11111111
-11|	Device ID|	0 to 127
-10|	PWM Parameter|	0 to 5
-9|	Shut Down Motors on Error|	0 to 7
-8|	Serial Timeout|	0 to 127
-7|	Motor M0 Acceleration|	0 to 127
-6|	Motor M1 Acceleration|	0 to 127
-5|	Motor M0 Brake Duration|	0 to 127
-4|	Motor M1 Brake Duration|	0 to 127
-3|	Motor M0 Current Limit / 2|	0 to 127
-2|	Motor M1 Current Limit / 2|	0 to 127
-1|	Motor M0 Current Limit Response|	0 to 127
-0 (LSB)|Motor M1 Current Limit Response|	0 to 127
+0|Register to Modify|See [Qik 2s12v10 User Guide](https://www.pololu.com/docs/0J29/5.a)
+1|New Configuration|Varies
 
 **Response Message:**
-* Payload Size: 13 Bytes
-* The reponse contains the configuration as it was just set. This is used to confirm the correct change was made to the parameters
-* See [Qik 2s12v10 User Guide -> Configuration Parameters](https://www.pololu.com/docs/0J29/5.a) for more details
+*  Payload Size: 2 bytes
 
 Byte|	Description|	Valid Range
 |:---:|:---:|:---:|
-12|	Reserved for Expansion|	0
-11|	Device ID|	0 to 127
-10|	PWM Parameter|	0 to 5
-9|	Shut Down Motors on Error|	0 to 7
-8|	Serial Timeout|	0 to 127
-7|	Motor M0 Acceleration|	0 to 127
-6|	Motor M1 Acceleration|	0 to 127
-5|	Motor M0 Brake Duration|	0 to 127
-4|	Motor M1 Brake Duration|	0 to 127
-3|	Motor M0 Current Limit / 2|	0 to 127
-2|	Motor M1 Current Limit / 2|	0 to 127
-1|	Motor M0 Current Limit Response|	0 to 127
-0 (LSB)|Motor M1 Current Limit Response|	0 to 127
+0|Register that was Set|See [Qik 2s12v10 User Guide](https://www.pololu.com/docs/0J29/5.a)
+1|New Configuration Value|Varies
 
 ---
 
 ## Command 0x12 – Get Motor Controller Configuration
 
 **Request Message:**
-* Payload Size: 1 byte (null)
-* This command reads the configuration of the motor controller without modifying any of the settings
-
-**Response Message:**
-* Payload Size: 13 bytes
-* See [Qik 2s12v10 User Guide -> Configuration Parameters](https://www.pololu.com/docs/0J29/5.a) for more details
+*  Payload Size: 1 byte
 
 Byte|	Description|	Valid Range
 |:---:|:---:|:---:|
-12|	Reserved for Expansion|	0
-11|	Device ID|	0 to 127
-10|	PWM Parameter|	0 to 5
-9|	Shut Down Motors on Error|	0 to 7
-8|	Serial Timeout|	0 to 127
-7|	Motor M0 Acceleration|	0 to 127
-6|	Motor M1 Acceleration|	0 to 127
-5|	Motor M0 Brake Duration|	0 to 127
-4|	Motor M1 Brake Duration|	0 to 127
-3|	Motor M0 Current Limit / 2|	0 to 127
-2|	Motor M1 Current Limit / 2|	0 to 127
-1|	Motor M0 Current Limit Response|	0 to 127
-0 (LSB)|Motor M1 Current Limit Response|	0 to 127
+0|Register to Read|See [Qik 2s12v10 User Guide](https://www.pololu.com/docs/0J29/5.a)
+
+**Response Message:**
+*  Payload Size: 2 bytes
+
+Byte|	Description|	Valid Range
+|:---:|:---:|:---:|
+0|Register that was Read|See [Qik 2s12v10 User Guide](https://www.pololu.com/docs/0J29/5.a)
+1|Value in Register|Varies
 
 ---
 
