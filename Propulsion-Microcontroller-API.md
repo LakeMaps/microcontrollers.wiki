@@ -21,8 +21,8 @@ More details about the communication protocol can be found via the [API Document
 
 Byte|	Description|	Valid Range
 |:---:|:---:|:---:|
-0|Register to Modify|See [Qik 2s12v10 User Guide](https://www.pololu.com/docs/0J29/5.a)
-1|New Configuration|Varies
+0|Register to Modify|See [Qik 2s12v10 User Guide](https://www.pololu.com/docs/0J29/5.a) parameter numbers
+1|New Configuration|See [Qik 2s12v10 User Guide](https://www.pololu.com/docs/0J29/5.a) parameter allowed values
 
 **Response Message:**
 *  Payload Size: 2 bytes
