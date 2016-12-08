@@ -56,24 +56,17 @@ Byte|	Description|	Valid Range
 ## Command 0x13 – Set Motor Speeds
 
 **Request Message:**
-* Payload Size: 9 bytes
+* Payload Size: 8 bytes
 * Used to set the speed of both motors simultaneously
 
 **Response Message:**
-* Payload Size: 9 bytes
+* Payload Size: 8 bytes
 * The response from the microcontroller to a set motor speed is to reply with the new motor speed to confirm the set was successful
 
 Byte|	Description|	Valid Range
 |:---:|:---:|:---:|
-8 (MSB)	|Reserved for Expansion	|0
-7|M0 Speed (MSB)|Integer -100 to 100|
-6|M0 Speed|Integer -100 to 100|
-5|M0 Speed|Integer -100 to 100|
-4|M0 Speed (LSB)|Integer -100 to 100|
-3|M1 Speed (MSB)|Integer -100 to 100|
-2|M1 Speed|Integer -100 to 100|
-1|M1 Speed|Integer -100 to 100|
-0|M1 Speed (LSB)|Integer -100 to 100|
+0 to 3|M0 Speed (MSB)|Integer -100 to 100|
+4 to 7|M1 Speed (MSB)|Integer -100 to 100|
 
 ---
 
@@ -84,20 +77,13 @@ Byte|	Description|	Valid Range
 *  Used to request the current being consumed by both motors.
 
 **Response Message:**
-*  Payload size: 9 bytes
+*  Payload size: 8 bytes
 *  Reply from the microcontroller contains the current of both motors in milliamps.
 
 Byte|Description|Valid Range
 |:---:|:---:|:---:|
-0|Reserved for Expansion|0
-1|M0 Current|Integer > 0
-2|M0 Current|Integer > 0		
-3|M0 Current|Integer > 0		
-4|M0 Current|Integer > 0		
-5|M1 Current|Integer > 0
-6|M1 Current|Integer > 0		
-7|M1 Current|Integer > 0		
-8 (LSB)|M1 Current|Integer > 0	
+0 to 3|M0 Current|Integer > 0		
+4 to 7|M1 Current|Integer > 0	
 
 ---
 
