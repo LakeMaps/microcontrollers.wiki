@@ -65,8 +65,8 @@ Byte|	Description|	Valid Range
 
 Byte|	Description|	Valid Range
 |:---:|:---:|:---:|
-0 to 3|M0 Speed (MSB)|Integer -100 to 100|
-4 to 7|M1 Speed (MSB)|Integer -100 to 100|
+0 to 3|M0 Speed (MSB)|Integer -255 to 255|
+4 to 7|M1 Speed (MSB)|Integer -255 to 255|
 
 ---
 
