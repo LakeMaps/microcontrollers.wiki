@@ -56,17 +56,17 @@ Byte|	Description|	Valid Range
 ## Command 0x13 – Set Motor Speeds
 
 **Request Message:**
-* Payload Size: 8 bytes
+* Payload Size: 4 bytes
 * Used to set the speed of both motors simultaneously
 
 **Response Message:**
-* Payload Size: 8 bytes
+* Payload Size: 4 bytes
 * The response from the microcontroller to a set motor speed is to reply with the new motor speed to confirm the set was successful
 
 Byte|	Description|	Valid Range
 |:---:|:---:|:---:|
-0 to 3|M0 Speed (MSB)|Integer -255 to 255|
-4 to 7|M1 Speed (MSB)|Integer -255 to 255|
+0 to 1|M0 Speed (MSB)|signed 16 bit, -255 to 255|
+2 to 3|M1 Speed (MSB)|signed 16 bit, -255 to 255|
 
 ---
 
@@ -77,13 +77,13 @@ Byte|	Description|	Valid Range
 *  Used to request the current being consumed by both motors.
 
 **Response Message:**
-*  Payload size: 8 bytes
+*  Payload size: 4 bytes
 *  Reply from the microcontroller contains the current of both motors in milliamps.
 
 Byte|Description|Valid Range
 |:---:|:---:|:---:|
-0 to 3|M0 Current|Integer > 0		
-4 to 7|M1 Current|Integer > 0	
+0 to 1|M0 Current|signed 16 bit, > 0	
+2 to 3|M1 Current|signed 16 bit, > 0
 
 ---
 
