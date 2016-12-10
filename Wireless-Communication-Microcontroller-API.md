@@ -1,4 +1,3 @@
-### Usage of this Page
 This page contains the commands used when communicating to and from the Wireless Communication Modules.
 
 More details about the communication protocol can be found via the [API Documentation Home Page](https://github.com/LakeMaps/Arduino/wiki/API-Documentation).
