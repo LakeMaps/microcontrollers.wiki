@@ -84,3 +84,24 @@ Byte|	Description|	Valid Range
 Byte|	Description|	Valid Range
 |:---:|:---:|:---:|
 0 |TX Successful|True or False
+
+## Command 0x0F – General Error Message
+
+**Request Message:**
+* Not applicable. A general error message is sent when a request has not been understood by the module (such as a CRC16 failure) or some other error occurred preventing a normal reply to a message.
+
+**Response Message:**
+*  Payload Size: 1 byte
+
+The table below explains the individual bit meanings of the single byte of the payload.
+
+Bit|	Description|	Valid Range
+|:---:|:---:|:---:|
+7 (MSB)|	Timeout	|0 or 1
+6|	Not Used|	0 or 1
+5|	Not Used|	0 or 1
+4|	Not Used|	0 or 1
+3|	Not Used|	0 or 1
+2|	Not Used|	0 or 1
+1|	Not Used|	0 or 1
+0 (LSB)|	CRC Error|	0 or 1
