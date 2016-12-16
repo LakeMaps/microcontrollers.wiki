@@ -121,13 +121,7 @@ Bit|	Description|	Valid Range
 
 The table below explains the individual bit meanings of the single byte of the payload.
 
-Bit|	Description|	Valid Range
-|:---:|:---:|:---:|
-7 (MSB)|	Timeout	|0 or 1
-6|	Not Used|	0 or 1
-5|	Not Used|	0 or 1
-4|	Not Used|	0 or 1
-3|	Not Used|	0 or 1
-2|	Not Used|	0 or 1
-1|	Not Used|	0 or 1
-0 (LSB)|	CRC Error|	0 or 1
+Value|	Description|
+|:---:|:---:|
+0x01|CRC Error
+0x02|Speed Command out of Range
