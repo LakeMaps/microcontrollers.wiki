@@ -55,9 +55,9 @@ Byte|	Description|	Valid Range
 8 to 11|Altitude (m)|float (4 bytes)
 12 to 15|Course|float (4 bytes)
 16 to 19|Speed (m/s)|float (4 bytes)
-20 to 23|Satellites|unsigned long (4 bytes)
-24 to 27|HDOP|unsigned long (4 bytes)
-28 to 31|Age of Data (ms)|unsigned long (4 bytes)
+20 to 21|Satellites|unsigned short (2 bytes)
+22 to 25|HDOP (in 1/100ths)|unsigned long (4 bytes)
+26 to 29|Age of Data (ms)|unsigned long (4 bytes)
 
 ---
 
@@ -86,5 +86,19 @@ Byte|	Description|	Valid Range
 
 **Response Message:**
 * Payload Size:  bytes
+
+## Command 0x2F - Error Reply
+
+**Request Message:**
+* Payload Size: 1 byte (null)
+
+**Response Message:**
+* Payload Size: 1 bytes
+
+Value|	Description|
+|:---:|:---:|
+0x01|CRC Error
+0x02|GPS Fix Not Established
+
 
 INCOMPLETE: https://github.com/sparkfun/SparkFun_MMA8452Q_Arduino_Library/tree/V_1.1.0
