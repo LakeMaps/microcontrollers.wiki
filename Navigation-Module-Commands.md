@@ -82,7 +82,7 @@ Byte|	Description|	Valid Range
 ## Command 0x2F - Error Reply
 
 **Request Message:**
-* Payload Size: 1 byte (null)
+* Not applicable. A general error message is sent when a request has not been understood by the module (such as a CRC16 failure) or some other error occurred preventing a normal reply to a message.
 
 **Response Message:**
 * Payload Size: 1 bytes
