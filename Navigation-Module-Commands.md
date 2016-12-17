@@ -46,7 +46,7 @@ Byte|	Description|	Valid Range
 * Payload Size: 1 byte (null)
 
 **Response Message:**
-* Payload Size: 32 bytes
+* Payload Size: 30 bytes
 
 Byte|	Description|	Valid Range
 |:---:|:---:|:---:|
