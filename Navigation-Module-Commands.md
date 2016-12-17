@@ -50,11 +50,11 @@ Byte|	Description|	Valid Range
 
 Byte|	Description|	Valid Range
 |:---:|:---:|:---:|
-0 to 3|Latitude|long (4 bytes)
-4 to 7|Longitude|long 4 bytes)
-8 to 11|Altitude (m)|long (4 bytes)
-12 to 15|Course|unsigned long(4 bytes)
-16 to 19|Speed (m/s)|unsigned long (4 bytes)
+0 to 3|Latitude|float (4 bytes)
+4 to 7|Longitude|float 4 bytes)
+8 to 11|Altitude (m)|float (4 bytes)
+12 to 15|Course|float (4 bytes)
+16 to 19|Speed (m/s)|float (4 bytes)
 20 to 23|Satellites|unsigned long (4 bytes)
 24 to 27|HDOP|unsigned long (4 bytes)
 28 to 31|Age of Data (ms)|unsigned long (4 bytes)
