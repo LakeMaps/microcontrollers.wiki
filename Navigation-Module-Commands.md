@@ -79,14 +79,6 @@ Byte|	Description|	Valid Range
 
 ---
 
-## Command 0x26 - Get Orientation Data
-
-**Request Message:**
-* Payload Size: 1 byte (null)
-
-**Response Message:**
-* Payload Size:  bytes
-
 ## Command 0x2F - Error Reply
 
 **Request Message:**
