@@ -90,7 +90,7 @@ Byte|	Description|	Valid Range
 Value|	Description|
 |:---:|:---:|
 0x01|CRC Error
-0x02|GPS Fix Not Established
+0x02|No Valid Data Available
 
 
 INCOMPLETE: https://github.com/sparkfun/SparkFun_MMA8452Q_Arduino_Library/tree/V_1.1.0
