@@ -56,14 +56,14 @@ Byte|	Description|	Valid Range
 ## Command 0x03 – Wireless Receive
 
 **Request Message:**
-*  Payload Size: 1 byte (null)
+*  Payload Size: 1 byte (null; 0x00)
 
 **Response Message:**
 *  Payload Size: 64 bytes
 
 Byte|	Description|	Valid Range
 |:---:|:---:|:---:|
-0|Message Available|True/False
+0|Message Available|True/False (1 or 0)
 1 to 61|Message Received|Any
 62 to 63|RSSI|0 to -114 (dBm)
 
