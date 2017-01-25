@@ -19,18 +19,18 @@ More details about the communication protocol can be found via the [API Document
 **Request Message:**
 *  Payload Size: 2 bytes
 
-Byte|	Description|	Valid Range
-|:---:|:---:|:---:|
-0|Register to Modify|See [Qik 2s12v10 User Guide](https://www.pololu.com/docs/0J29/5.a) parameter numbers
-1|New Configuration|See [Qik 2s12v10 User Guide](https://www.pololu.com/docs/0J29/5.a) parameter allowed values
+Byte|	Title|	Description|	Valid Range
+|:---:|:---:|:---:|:---:|
+0|Register|Parameter being changed|See [Qik 2s12v10 User Guide](https://www.pololu.com/docs/0J29/5.a) parameter numbers
+1|Value|New configuration value|See [Qik 2s12v10 User Guide](https://www.pololu.com/docs/0J29/5.a) parameter allowed values
 
 **Response Message:**
 *  Payload Size: 2 bytes
 
-Byte|	Description|	Valid Range
-|:---:|:---:|:---:|
-0|Register that was Set|See [Qik 2s12v10 User Guide](https://www.pololu.com/docs/0J29/5.a)
-1|New Configuration Value|Varies
+Byte|	Title|	Description|	Valid Range
+|:---:|:---:|:---:|:---:|
+0|Register|Parameter that was changed|See [Qik 2s12v10 User Guide](https://www.pololu.com/docs/0J29/5.a)
+1|Value|New configuration value|Varies
 
 ---
 
@@ -39,17 +39,17 @@ Byte|	Description|	Valid Range
 **Request Message:**
 *  Payload Size: 1 byte
 
-Byte|	Description|	Valid Range
-|:---:|:---:|:---:|
-0|Register to Read|See [Qik 2s12v10 User Guide](https://www.pololu.com/docs/0J29/5.a)
+Byte|	Title|	Description|	Valid Range
+|:---:|:---:|:---:|:---:|
+0|Register|Which parameter to read|See [Qik 2s12v10 User Guide](https://www.pololu.com/docs/0J29/5.a)
 
 **Response Message:**
 *  Payload Size: 2 bytes
 
-Byte|	Description|	Valid Range
-|:---:|:---:|:---:|
-0|Register that was Read|See [Qik 2s12v10 User Guide](https://www.pololu.com/docs/0J29/5.a)
-1|Value in Register|Varies
+Byte|	Title|	Description|	Valid Range
+|:---:|:---:|:---:|:---:|
+0|Register|Which parameter was read|See [Qik 2s12v10 User Guide](https://www.pololu.com/docs/0J29/5.a)
+1|Value|Parameter configuration|Varies
 
 ---
 
@@ -63,10 +63,10 @@ Byte|	Description|	Valid Range
 * Payload Size: 4 bytes
 * The response from the microcontroller to a set motor speed is to reply with the new motor speed to confirm the set was successful
 
-Byte|	Description|	Valid Range
-|:---:|:---:|:---:|
-0 to 1|M0 Speed (MSB)|signed 16 bit, -255 to 255|
-2 to 3|M1 Speed (MSB)|signed 16 bit, -255 to 255|
+Byte|	Title|	Description|	Valid Range
+|:---:|:---:|:---:|:---:|
+0 to 1|M0 Speed|Speed to set M0|signed 16 bit, -255 to 255|
+2 to 3|M1 Speed|Speed to set M1|signed 16 bit, -255 to 255|
 
 ---
 
@@ -80,10 +80,10 @@ Byte|	Description|	Valid Range
 *  Payload size: 4 bytes
 *  Reply from the microcontroller contains the current of both motors in milliamps.
 
-Byte|Description|Valid Range
-|:---:|:---:|:---:|
-0 to 1|M0 Current|signed 16 bit, > 0	
-2 to 3|M1 Current|signed 16 bit, > 0
+Byte|	Title|	Description|	Valid Range
+|:---:|:---:|:---:|:---:|
+0 to 1|M0 Current|Current in milliamps|signed 16 bit, > 0	
+2 to 3|M1 Current|Current in milliamps|signed 16 bit, > 0
 
 ---
 
