@@ -19,18 +19,18 @@ More details about the communication protocol can be found via the [API Document
 **Request Message:**
 *  Payload Size: 2 bytes
 
-Byte|	Description|	Valid Range
-|:---:|:---:|:---:|
-0|Register to Modify|See [RFM69HCW Manual](https://cdn.sparkfun.com/datasheets/Wireless/General/RFM69HCW-V1.1.pdf)
-1|New Configuration|Varies
+Byte|	Title|   Description|	Valid Range
+|:---:|:---:|:---:|:---:|
+0|Register|Parameter being modified|See [RFM69HCW Manual](https://cdn.sparkfun.com/datasheets/Wireless/General/RFM69HCW-V1.1.pdf)
+1|Value|New configuration value|Varies
 
 **Response Message:**
 *  Payload Size: 2 bytes
 
-Byte|	Description|	Valid Range
-|:---:|:---:|:---:|
-0|Register that was Set|See [RFM69HCW Manual](https://cdn.sparkfun.com/datasheets/Wireless/General/RFM69HCW-V1.1.pdf)
-1|New Configuration Value|Varies
+Byte|	Title|   Description|	Valid Range
+|:---:|:---:|:---:|:---:|
+0|Register|Parameter that was modified|See [RFM69HCW Manual](https://cdn.sparkfun.com/datasheets/Wireless/General/RFM69HCW-V1.1.pdf)
+1|Value|New Configuration Value|Varies
 
 ---
 
@@ -39,17 +39,17 @@ Byte|	Description|	Valid Range
 **Request Message:**
 *  Payload Size: 1 byte
 
-Byte|	Description|	Valid Range
-|:---:|:---:|:---:|
-0|Register to Read|See [RFM69HCW Manual](https://cdn.sparkfun.com/datasheets/Wireless/General/RFM69HCW-V1.1.pdf)
+Byte|	Title|   Description|	Valid Range
+|:---:|:---:|:---:|:---:|
+0|Register|Parameter to read|See [RFM69HCW Manual](https://cdn.sparkfun.com/datasheets/Wireless/General/RFM69HCW-V1.1.pdf)
 
 **Response Message:**
 *  Payload Size: 2 bytes
 
-Byte|	Description|	Valid Range
-|:---:|:---:|:---:|
-0|Register that was Read|See [RFM69HCW Manual](https://cdn.sparkfun.com/datasheets/Wireless/General/RFM69HCW-V1.1.pdf)
-1|Value in Register|Varies
+Byte|	Title|   Description|	Valid Range
+|:---:|:---:|:---:|:---:|
+0|Register|Parameter that was read|See [RFM69HCW Manual](https://cdn.sparkfun.com/datasheets/Wireless/General/RFM69HCW-V1.1.pdf)
+1|Value|Value in Register|Varies
 
 ---
 
@@ -61,11 +61,11 @@ Byte|	Description|	Valid Range
 **Response Message:**
 *  Payload Size: 64 bytes
 
-Byte|	Description|	Valid Range
-|:---:|:---:|:---:|
+Byte|	Title|   Description|	Valid Range
+|:---:|:---:|:---:|:---:|
 0|Message Available|True/False (1 or 0)
-1 to 61|Message Received|Any
-62 to 63|RSSI|0 to -114 (dBm)
+1 to 61|Message|Payload of incoming wireless message|Any
+62 to 63|RSSI|Signal strength|0 to -114 (dBm)
 
 ---
 
@@ -74,16 +74,16 @@ Byte|	Description|	Valid Range
 **Request Message:**
 *  Payload Size: 61 bytes (contents of message)
 
-Byte|	Description|	Valid Range
-|:---:|:---:|:---:|
-0 to 60|Message to Send|Any
+Byte|	Title|   Description|	Valid Range
+|:---:|:---:|:---:|:---:|
+0 to 60|Message|Payload to send over wireless|Any
 
 **Response Message:**
 *  Payload Size: 1 bytes
 
-Byte|	Description|	Valid Range
-|:---:|:---:|:---:|
-0 |TX Successful|True or False
+Byte|	Title|   Description|	Valid Range
+|:---:|:---:|:---:|:---:|
+0 |TX Status|Whether or not the message was sent successfully|True or False
 
 ## Command 0x0F – General Error Message
 
