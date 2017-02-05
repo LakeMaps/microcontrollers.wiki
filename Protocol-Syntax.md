@@ -44,3 +44,10 @@ The payload of each message is dependent upon the command issued. However, each 
 ### CRC16 – Checksum
 
 The CRC16 (a 16-bit [Cyclic Redundancy Check](https://en.wikipedia.org/wiki/Cyclic_redundancy_check)) is a method by which the validity of a serial message can be verified. It is a mathematical equation applied to the entire message (except the CRC itself) by the sender and is then verified by the receiver. If there is a discrepancy then it is known that the message is corrupted.
+
+The [CRC-CCITT (XMODEM)](https://en.wikipedia.org/wiki/XMODEM#XMODEM-CRC) is the particular algorithm used.
+
+**Resources:**
+
+- [On-line CRC calculator and library](https://www.lammertbies.nl/comm/info/crc-calculation.html)
+- [libcrc.org – Open Source CRC Library in C](https://www.libcrc.org)
