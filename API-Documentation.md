@@ -6,10 +6,10 @@ It describes the message structure to be followed and defines an exhaustive set 
 
 1. [Protocol Syntax](https://github.com/LakeMaps/Arduino/wiki/Protocol-Syntax)
    * [Message Structure](https://github.com/LakeMaps/Arduino/wiki/Protocol-Syntax#message-structure)
-   * [Start Indicator Byte](https://github.com/LakeMaps/Arduino/wiki/Protocol-Syntax#start-indicator-byte)
-   * [Command Number Byte](https://github.com/LakeMaps/Arduino/wiki/Protocol-Syntax#command-number-byte)
-   * [Payload](https://github.com/LakeMaps/Arduino/wiki/Protocol-Syntax#payload)
-   * [CRC-16 Checksum](https://github.com/LakeMaps/Arduino/wiki/Protocol-Syntax#crc16--checksum)
+       * [Start Indicator Byte](https://github.com/LakeMaps/Arduino/wiki/Protocol-Syntax#start-indicator-byte)
+       * [Command Number Byte](https://github.com/LakeMaps/Arduino/wiki/Protocol-Syntax#command-number-byte)
+       * [Payload](https://github.com/LakeMaps/Arduino/wiki/Protocol-Syntax#payload)
+       * [CRC-16 Checksum](https://github.com/LakeMaps/Arduino/wiki/Protocol-Syntax#crc16--checksum)
 
 2. [Wireless Communication Commands](https://github.com/LakeMaps/Arduino/wiki/Wireless-Communication-Microcontroller-API)
     * [`0x00` - Reset Wireless Module](https://github.com/LakeMaps/Arduino/wiki/Wireless-Communication-Microcontroller-API#command-0x00--reset-wireless-module)
