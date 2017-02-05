@@ -22,7 +22,7 @@ Block Start	|Block End|	Microcontroller|
 | :-------------: |:-------------:| :-----:|
 `0x00`|	`0x0F`|	[Wireless Communications](https://github.com/LakeMaps/Arduino/wiki/Wireless-Communication-Microcontroller-API)
 `0x10`|	`0x1F`|	[Propulsion](https://github.com/LakeMaps/Arduino/wiki/Propulsion-Microcontroller-API)
-`0x20`|	`0x2F`|	Navigation
+`0x20`|	`0x2F`| 
 `0x30`|	`0x3F`|	
 `0x40`|	`0x4F`|	
 `0x50`|	`0x5F`|	
