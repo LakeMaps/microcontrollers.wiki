@@ -2,8 +2,6 @@ This page is intended as a reference for the developers of the communication pro
 
 It describes the message structure to be followed and defines an exhaustive set of commands that are used to communicate between devices. Further, each command has an inherent payload structure for each direction of data transfer which is also described here.
 
-Development of this page is being discussed in [this issue](https://github.com/LakeMaps/Arduino/issues/1).
-
 ## Table of Contents
 
 1. [Protocol Syntax](https://github.com/LakeMaps/Arduino/wiki/Protocol-Syntax)
