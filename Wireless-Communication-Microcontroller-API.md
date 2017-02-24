@@ -7,10 +7,18 @@ More details about the communication protocol can be found via the [API Document
 ## Command 0x00 – Reset Wireless Module
 
 **Request Message:**
-*  Payload Size: 1 byte (null)
+*  Payload size: 1 byte
+
+Byte|	Description|	Valid Range
+|:---:|:---:|:---:|
+0|Null Byte|`0x00`
 
 **Response Message:**
-*  Payload Size: 1 byte
+*  Payload size: 1 byte
+
+Byte|	Description|	Valid Range
+|:---:|:---:|:---:|
+0|Null Byte|`0x00`
  
 ---
 
@@ -56,7 +64,11 @@ Byte|	Title|   Description|	Valid Range
 ## Command 0x03 – Wireless Receive
 
 **Request Message:**
-*  Payload Size: 1 byte (null; 0x00)
+*  Payload Size: 1 byte
+
+Byte|	Description|	Valid Range
+|:---:|:---:|:---:|
+0|Null Byte|`0x00`
 
 **Response Message:**
 *  Payload Size: 64 bytes
