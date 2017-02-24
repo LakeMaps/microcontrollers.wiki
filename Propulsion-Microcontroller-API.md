@@ -9,8 +9,16 @@ More details about the communication protocol can be found via the [API Document
 **Request Message:**
 * Payload Size: 1 byte (null)
 
+Byte|	Description|	Valid Range
+|:---:|:---:|:---:|
+0|Null Byte|`0x00`
+
 **Response Message:**
 * Payload Size: 1 byte
+
+Byte|	Description|	Valid Range
+|:---:|:---:|:---:|
+0|Null Byte|`0x00`
 
 ---
 
@@ -59,22 +67,30 @@ Byte|	Title|	Description|	Valid Range
 * Payload Size: 4 bytes
 * Used to set the speed of both motors simultaneously
 
+Byte|	Title|	Description|	Valid Range
+|:---:|:---:|:---:|:---:|
+0 to 1|M0 Speed|Speed to set M0|signed 16 bit, -255 to 255|
+2 to 3|M1 Speed|Speed to set M1|signed 16 bit, -255 to 255|
+
 **Response Message:**
 * Payload Size: 4 bytes
 * The response from the microcontroller to a set motor speed is to reply with the new motor speed to confirm the set was successful
 
 Byte|	Title|	Description|	Valid Range
 |:---:|:---:|:---:|:---:|
-0 to 1|M0 Speed|Speed to set M0|signed 16 bit, -255 to 255|
-2 to 3|M1 Speed|Speed to set M1|signed 16 bit, -255 to 255|
+0 to 1|M0 Speed|New M0 Speed|signed 16 bit, -255 to 255|
+2 to 3|M1 Speed|New M1 Speed|signed 16 bit, -255 to 255|
 
 ---
 
 ## Command 0x14 - Get Motor Currents
 
 **Request Message:**
-*  Payload Size: 1 byte (null)
-*  Used to request the current being consumed by both motors.
+*  Payload Size: 1 byte
+
+Byte|	Description|	Valid Range
+|:---:|:---:|:---:|
+0|Null Byte|`0x00`
 
 **Response Message:**
 *  Payload size: 4 bytes
@@ -91,8 +107,11 @@ Byte|	Title|	Description|	Valid Range
 
 **Request Message:**
 *  Payload Size: 1 byte (null)
-*  Requests the errors currently active on the device.
 *  Note: The act of reading the errors will clear them from the device.
+
+Byte|	Description|	Valid Range
+|:---:|:---:|:---:|
+0|Null Byte|`0x00`
 
 **Response Message:**
 *  Payload Size: 1 byte
