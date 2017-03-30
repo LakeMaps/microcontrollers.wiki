@@ -69,8 +69,8 @@ Byte|	Title|	Description|	Valid Range
 
 Byte|	Title|	Description|	Valid Range
 |:---:|:---:|:---:|:---:|
-0 to 1|M0 Speed|Speed to set M0|signed 16 bit, -255 to 255|
-2 to 3|M1 Speed|Speed to set M1|signed 16 bit, -255 to 255|
+0 to 1|M0 Speed|Speed to set M0|signed 16 bit, -127 to 127|
+2 to 3|M1 Speed|Speed to set M1|signed 16 bit, -127 to 127|
 
 **Response Message:**
 * Payload Size: 4 bytes
