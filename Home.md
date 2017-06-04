@@ -1,1 +1,1 @@
-Welcome to the Arduino wiki!
+Welcome to Lake Maps' microcontrollers wiki!
