@@ -144,3 +144,4 @@ Value|	Description|
 |:---:|:---:|
 0x01|CRC Error
 0x02|Speed Command out of Range
+0x03|Command Not Available
